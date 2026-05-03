@@ -1,0 +1,142 @@
+/* Reset and body setup */
+html, body {
+	margin: 0;
+	padding: 0;
+	height: 100%;
+	font-family: 'Arial', sans-serif;
+	background: #f4f4f9;
+  
+}
+
+body {
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+
+	background-image: url("images/wellness.jpg");
+	background-size: cover;        /* makes image fill screen */
+	background-position: center;   /* keeps it centered */
+	background-repeat: no-repeat;
+	
+}
+
+header {
+	color: white;
+	padding: 80px 20px;
+	text-align: center;
+	backdrop-filter: blur(4px);
+}
+
+/* Header */
+/* header {
+  background: linear-gradient(135deg, #595a5c, #ab84ce);
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+  padding-bottom: 100px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+} */
+
+header h1 {
+  margin: 0;
+  font-size: 3rem;
+  letter-spacing: 2px;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* Container (cards) */
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  padding: 50px 20px;
+  /* flex-grow: 1; */
+}
+
+/* Cards */
+.card {
+	background: rgba(255,255,255,0.9);
+	padding: 30px 20px;
+	width: 280px;
+	border-radius: 18px;
+	box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+	text-align: center;
+	transition: transform 0.3s, box-shadow 0.3s;
+	backdrop-filter: blur(6px);
+}
+
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+.card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  border: 3px solid #4a90e2;
+}
+
+.card h2 {
+  margin: 10px 0 5px;
+  font-size: 1.4rem;
+  color: #333;
+}
+
+.card p {
+  color: #666;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+/* .card a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 25px;
+  background: #4a90e2;
+  color: white;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.card a:hover {
+  background: #3578c6;
+  transform: scale(1.05);
+} */
+
+.card a {
+	display: inline-block;
+	margin-top: 10px;
+	padding: 10px 25px;
+	background: linear-gradient(135deg, #4a90e2, #7b61ff);
+	color: white;
+	text-decoration: none;
+	border-radius: 50px;
+	font-weight: bold;
+	transition: all 0.3s;
+}
+
+.card a:hover {
+	transform: scale(1.1);
+}
+
+/* Sticky Footer */
+footer {
+  background: #ffffff;
+  color: rgb(0, 0, 0);
+  padding: 10px;
+  text-align: center;
+  margin-top: auto;
+  font-size: 0.95rem;
+}

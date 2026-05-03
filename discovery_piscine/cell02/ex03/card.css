@@ -1,0 +1,79 @@
+body {
+    height: 100vh;
+    margin: 0;
+}
+
+h1 {
+    top: 20px;
+    text-align: center;
+    
+}
+
+.wrapper{
+    display: flex;
+    justify-content: center;
+}
+
+.bigcontainer{
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px 0 #9b9b9b, 0 6px 20px 0 #808080;
+}
+
+.monkpic{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.socials{
+    width: 120px;
+    height: auto;
+    margin: 15px 0;
+}
+
+.info {
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+#first {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 900;
+    font-size: 36px;
+
+}
+
+#second {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 18px;
+    color: grey;
+    padding-top: 10px;
+}
+
+#third {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    padding-top: 10px;
+}
+
+
+button {
+    width: 100%;
+    margin: 0;
+    padding: 15px;
+    border: none;
+    background-color: #000000;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #404040;
+
+}

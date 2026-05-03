@@ -1,0 +1,58 @@
+body, html {
+    height: 100%;
+    margin: 0%;
+    padding: 0%;
+}
+
+.bgimg1, .bgimg2 {
+    position: relative;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.bgimg1 {
+    background-image: url("monkey1.jpg");
+    min-height: 100vh;
+}
+
+.bgimg2 {
+    background-image: url("monkey2.png");
+    min-height: 100vh
+}
+
+.paragraph {
+    color: #375a9c;
+    background-color:rgb(236, 253, 255);
+    text-align:center;
+    padding:50px 80px;
+    text-align: center;
+}
+
+.text {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 100%;
+    text-align: center;
+    color: #000;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bolder;
+}
+
+.text span.border {
+    background-color: #fff;
+    color: #111;
+    padding: 18px;
+    font-size: 25px;
+    letter-spacing: 10px;
+}
+
+.text span.border1 {
+    background-color: #111;
+    color: #fff;
+    padding: 18px;
+    font-size: 25px;
+    letter-spacing: 10px;
+}
